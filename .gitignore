@@ -1,0 +1,11 @@
+contracts/cache/
+contracts/out/
+contracts/broadcast/
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+.env
+.env.local
+.env.*.local
+.DS_Store
