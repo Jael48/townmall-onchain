@@ -43,4 +43,13 @@ cd contracts
 forge install foundry-rs/forge-std --no-commit
 forge install OpenZeppelin/openzeppelin-contracts --no-commit
 forge test
+
+cd ..
+npm install
+npm run build
+npm run dev
 ```
+
+Copy `.env.example` to `.env.local` for local configuration. Never place a private
+key in this file or commit it. Contract actions stay disabled until verified
+deployment addresses are set.

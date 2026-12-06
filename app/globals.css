@@ -1,0 +1,181 @@
+:root {
+  color-scheme: dark;
+  --ink: #f7f4ea;
+  --muted: #b9b5aa;
+  --panel: rgba(20, 24, 21, 0.92);
+  --line: #3a413a;
+  --green: #88c999;
+  --amber: #ddb76a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  background:
+    radial-gradient(circle at 15% 10%, rgba(93, 136, 105, 0.22), transparent 28rem),
+    #101310;
+  color: var(--ink);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+main {
+  width: min(1120px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 32px 0 48px;
+}
+
+header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  max-width: 720px;
+  margin-bottom: 0;
+  font-size: clamp(2.2rem, 6vw, 5rem);
+  line-height: 0.95;
+}
+
+.eyebrow {
+  color: var(--green);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+header button,
+.notice button,
+.actions button {
+  border: 1px solid var(--green);
+  border-radius: 999px;
+  background: var(--green);
+  color: #101310;
+  font-weight: 700;
+  padding: 12px 16px;
+}
+
+.notice,
+.directory,
+.actions,
+.status {
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--panel);
+  margin-top: 16px;
+  padding: 20px;
+}
+
+.notice {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  color: var(--amber);
+}
+
+.empty {
+  color: var(--muted);
+  margin-bottom: 0;
+}
+
+.town {
+  margin-top: 16px;
+}
+
+.shop {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: transparent;
+  color: var(--ink);
+  margin-top: 8px;
+  padding: 12px;
+  text-align: left;
+}
+
+.shop span {
+  color: var(--muted);
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.actions form {
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+}
+
+.actions label {
+  display: grid;
+  gap: 6px;
+  margin: 12px 0;
+}
+
+.actions input {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #0b0d0b;
+  color: var(--ink);
+  padding: 10px;
+}
+
+.status a {
+  color: var(--green);
+}
+
+footer {
+  color: var(--muted);
+  margin-top: 24px;
+  text-align: center;
+}
+
+@media (max-width: 700px) {
+  header,
+  .notice {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .actions {
+    grid-template-columns: 1fr;
+  }
+}
