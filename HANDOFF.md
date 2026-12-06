@@ -2,8 +2,8 @@ TOWNMALL ON-CHAIN: APPLICATION HANDOFF
 Date/time finished (ET): 2026-12-06 01:44 AM ET
 GitHub organization URL:              https://github.com/townmall
 Repo URL:                             https://github.com/townmall/townmall-onchain
-Latest commit (hash + message):       NOT DONE
-Number of commits:                    NOT DONE
+Latest committed implementation:        9f1fe36 add Next.js frontend and application handoff
+Number of commits in implementation:   6
 Tests passing (yes/no + count):       yes / 12
 Live demo URL:                        NOT DONE
 Demo video URL (Loom/unlisted YouTube, ~2 min): NOT DONE
